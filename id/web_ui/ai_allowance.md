@@ -1,0 +1,21 @@
+# `id` · web_ui · `ai_allowance`
+
+[`id`](../README.md) · [All locales](../../README.md) · 15 of 15 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `ai_allowance.used_up` | You used all of your usage credits. __Top up or add a key__ to continue. | English | [line 6958](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6958) |
+| `ai_allowance.balance_unit.one` | credit left | English | [line 6960](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6960) |
+| `ai_allowance.balance_unit.other` | credits left | English | [line 6961](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6961) |
+| `ai_allowance.about_plugins.one` | about 1 plugin | English | [line 6963](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6963) |
+| `ai_allowance.about_plugins.other` | about %{count} plugins | English | [line 6964](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6964) |
+| `ai_allowance.left` | %{credits} left | English | [line 6965](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6965) |
+| `ai_allowance.left_renews` | %{credits} left · renews %{date} | English | [line 6966](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6966) |
+| `ai_allowance.left_expires` | %{credits} left · expires %{date} | English | [line 6967](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6967) |
+| `ai_allowance.left_some_expire` | %{credits} left · %{expiring} expire %{date} | English | [line 6968](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6968) |
+| `ai_allowance.sources.plus` | TRMNL+ · %{credits} every month | English | [line 6970](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6970) |
+| `ai_allowance.sources.signup` | Welcome credits | English | [line 6971](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6971) |
+| `ai_allowance.sources.earned` | Earned for sharing | English | [line 6972](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6972) |
+| `ai_allowance.sources.coral_edition` | Coral Edition | English | [line 6973](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6973) |
+| `ai_allowance.sources.admin` | From the TRMNL team | English | [line 6974](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6974) |
+| `ai_allowance.sources.topup` | Bought | English | [line 6975](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/id.yml#L6975) |

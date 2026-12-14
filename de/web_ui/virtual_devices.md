@@ -1,0 +1,15 @@
+# `de` · web_ui · `virtual_devices`
+
+[`de`](../README.md) · [All locales](../../README.md) · 9 of 10 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `virtual_devices.create.byod_created` | BYOD device created! | English | [line 7471](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7471) |
+| `virtual_devices.create.byod_fully_claimed` | All BYOD devices for this order have already been claimed. | English | [line 7472](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7472) |
+| `virtual_devices.create.developer_edition_fully_claimed` | All developer edition devices for this order have already been claimed. | English | [line 7473](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7473) |
+| `virtual_devices.create.error` | Virtual device could not be created - try again or email support@trmnl.com | English | [line 7474](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7474) |
+| `virtual_devices.create.hackathon_already_created` | A device has already been created for this hackathon entry. | English | [line 7475](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7475) |
+| `virtual_devices.create.hackathon_created` | Hackathon device created! Check your email. | English | [line 7476](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7476) |
+| `virtual_devices.create.virtual_created` | Virtual device created! | English | [line 7477](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7477) |
+| `virtual_devices.create.hardware_order` | This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL t… | English | [line 7478](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7478) |
+| `virtual_devices.create.find_your_friendly_id` | Find your Friendly ID | English | [line 7479](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L7479) |

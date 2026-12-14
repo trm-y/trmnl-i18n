@@ -1,0 +1,25 @@
+# `it` · web_ui · `developer_apps`
+
+[`it`](../README.md) · [All locales](../../README.md) · 19 of 19 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `developer_apps.title` | Developer apps | English | [line 6921](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6921) |
+| `developer_apps.hint` | Let people connect your app to their TRMNL account. | English | [line 6922](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6922) |
+| `developer_apps.register` | Register an app | English | [line 6923](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6923) |
+| `developer_apps.name` | App name | English | [line 6924](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6924) |
+| `developer_apps.redirect_uri` | Redirect URIs | English | [line 6925](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6925) |
+| `developer_apps.redirect_uri_hint` | One per line. https only, except localhost. | English | [line 6926](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6926) |
+| `developer_apps.public_client` | A mobile, desktop or single-page app that cannot keep a secret | English | [line 6927](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6927) |
+| `developer_apps.client_id` | Client ID | English | [line 6928](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6928) |
+| `developer_apps.client_secret` | Client secret | English | [line 6929](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6929) |
+| `developer_apps.how_to_connect_html` | Send people through the authorization code flow with PKCE, then call the API with the acc… | English | [line 6930](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6930) |
+| `developer_apps.connections.zero` | no connections yet | English | [line 6932](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6932) |
+| `developer_apps.connections.one` | 1 connection | English | [line 6933](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6933) |
+| `developer_apps.connections.other` | %{count} connections | English | [line 6934](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6934) |
+| `developer_apps.created` | App registered. | English | [line 6935](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6935) |
+| `developer_apps.deleted` | App deleted. Every connection it held is revoked. | English | [line 6936](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6936) |
+| `developer_apps.delete` | Delete app | English | [line 6937](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6937) |
+| `developer_apps.delete_confirm` | Delete %{name}? Everyone who connected it loses the connection. | English | [line 6938](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6938) |
+| `developer_apps.device_required` | Developer apps need a TRMNL device on your account. | English | [line 6939](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6939) |
+| `developer_apps.manage` | Manage developer apps | English | [line 6940](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/it.yml#L6940) |
